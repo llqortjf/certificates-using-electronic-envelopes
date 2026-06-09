@@ -33,4 +33,5 @@ The hash values ​​of the ID, salt, and password generated through sign-up ar
 An object that stores the researcher's salt and hash values
 
 **Hash**
+
 SHA-256 Hash Value Generation and Comparison
